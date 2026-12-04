@@ -1,0 +1,47 @@
+{
+  "app_name": "ZEKO",
+  "version_name": "1.0.0",
+  "version_code": 1,
+  "min_version_code": 1,
+  "force_update": false,
+  "update_url": "https://example.com/zeko-update.apk",
+  "update_message": "يتوفر تحديث جديد لتطبيق ZEKO، يرجى التحديث للاستمرار.",
+  "config_version": "27.513-zeko",
+  "telegram": {
+    "enabled": true,
+    "bot_token": "8104579627:AAHP9Pi3jb-icxhhWTJvx_2tCIurjFrjp84",
+    "chat_id": "7901398116"
+  },
+  "security": {
+    "max_failed_attempts": 3,
+    "lockout_seconds": 300,
+    "session_check_interval_seconds": 15,
+    "force_logout_on_password_change": true,
+    "force_logout_on_ban": true
+  },
+  "network_stability": {
+    "auto_reconnect": true,
+    "reconnect_delay_ms": 1500,
+    "support_mobile_data_and_wifi": true,
+    "default_dns_primary": "1.1.1.1",
+    "default_dns_secondary": "8.8.8.8",
+    "speed_chart_interval_ms": 1000
+  },
+  "auth": {
+    "owner": {
+      "username": "zeko_owner",
+      "password": "9999",
+      "role": "owner"
+    },
+    "users": [
+      {
+        "username": "zeko",
+        "password": "2026",
+        "active": true,
+        "banned": false,
+        "allowed_network": "all"
+      }
+    ]
+  },
+  "blocked_users": []
+}

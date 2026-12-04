@@ -1,0 +1,22 @@
+name: zeko_tunnel
+description: ZEKO Network & Tunneling Application with multi-network stability and owner security.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  device_info_plus: ^10.1.2
+  connectivity_plus: ^6.0.5
+  shared_preferences: ^2.3.2
+  fl_chart: ^0.69.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - zeko_servers_networks.json
+    - zeko_remote_config.json
